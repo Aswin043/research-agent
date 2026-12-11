@@ -57,7 +57,7 @@ def research(sub: SubQuestion) -> dict:
             "answer": answer}
 
 def research_all(subs: list[SubQuestion]) -> list[dict]:
-    with ThreadPoolExecutor[max_workers=3] as pool:
+    with ThreadPoolExecutor(max_workers=3) as pool:
         return list(pool.map(research,subs))
 
 def write(question: str, findings: list[dict]) -> str:

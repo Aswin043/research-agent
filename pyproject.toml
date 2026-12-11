@@ -7,7 +7,12 @@ authors = [
     { name = "aput0225", email = "aput0225@uni.sydney.edu.au" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "google-genai>=3.9.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "tavily-python>=0.8.5",
+]
 
 [project.scripts]
 research-agent = "research_agent:main"
